@@ -1,0 +1,196 @@
+/* Reset ee configurações gerais*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Arial', Helvetica, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items:  center;
+    justify-content:  center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+}
+
+/* Card principal */
+.calculator-card {
+    height: 400px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.calculator-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Cabeçalho */ 
+.header {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+ 
+.header p {
+    opacity: 0.9;
+    font-size: 14px;
+}
+
+/* Area da calculadora */
+.calculator {
+    margin-bottom: 15px;
+}
+
+label {
+      display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.input-field {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e1e5e9;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #667eea;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.input-field::placeholder {
+    color: #a0a0a0;
+}
+
+/* Botão */
+.calculate-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    padding: 30px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.calculate-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.calculate-btn:active {
+    transform: translateY(0);
+}
+
+/* Resultados */
+.results {
+    margin-top: 25px;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.5s ease;
+}
+
+.results.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.result-item {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-weight: 500;
+    border-left: 4px solid #667eea;
+}
+
+.classification {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Cores para as classificações */
+.abaixo-peso {
+    background: #fff3cd !important;
+    border-left-color: #ffc107 !important;
+    color: #856404;
+}
+
+.peso-ideal {
+    background: #d4edda !important;
+    border-left-color: #28a745 !important;
+    color: #155724;
+}
+
+.sobrepeso {
+    background: #ffeaa7 !important;
+    border-left-color: #fdcb6e !important;
+    color: #e17055;
+}
+
+.obesidade-i {
+    background: #fed7d7 !important;
+    border-left-color: #fc8181 !important;
+    color: #c53030;
+}
+
+.obesidade-ii {
+    background: #feb2b2 !important;
+    border-left-color: #f56565 !important;
+    color: #c53030;
+}
+
+.obesidade-iii {
+    background: #fc8181 !important;
+    border-left-color: #e53e3e !important;
+    color: #fff;
+}
+
+/* Responsivo */
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+    
+    .calculator {
+        padding: 20px;
+    }
+    
+    .header {
+        padding: 25px 15px;
+    }
+    
+    .header h1 {
+        font-size: 24px;
+    }
+}
